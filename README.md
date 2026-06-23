@@ -43,8 +43,8 @@ SelfDrop 是一个仅供本机使用的 macOS 文件中转工具。它把收起�
 本项目不提供预编译安装包——你需要**自己拉取代码、在本地构建后使用**。先把代码拉下来：
 
 ```bash
-git clone <your-repo-url>
-cd SelfDrop
+git clone https://github.com/lirui310/self-drop.git
+cd self-drop
 ```
 
 下面有两条路径：想先试一下用 **A**，想当成每天常驻的工具用 **B**。
