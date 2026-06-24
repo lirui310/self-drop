@@ -218,7 +218,7 @@ final class TrayStore: ObservableObject {
         applyRemovals(unavailableByTray)
     }
 
-    private static func unavailableItemIDs(in trays: [Tray]) -> [UUID: Set<UUID>] {
+    nonisolated private static func unavailableItemIDs(in trays: [Tray]) -> [UUID: Set<UUID>] {
         var result: [UUID: Set<UUID>] = [:]
         for tray in trays {
             let ids = Set(tray.items.lazy.filter { !$0.isAvailable }.map(\.id))
